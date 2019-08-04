@@ -13,7 +13,7 @@ In donnerdungeon you try to strategically pick and upgrade troops to put in the 
 A game of donnerdungeon is structured in a set number of rounds. Every round is seperated into a combat and investing phase. The round starts with the investing phase. Here every player can invest satoshi to fight in the upcoming combat phase. The highest betting contender will fight against the champion. After a set amount of time the investment phase ends. In the combat phase both players troops will fight against each other until one group is elimated. The winner will become the next champion. 
 
 ## Picking and upgrading troops
-At the start of each combat phase you get to choose one out of three random troops of the lowest level. Your main group has 5 slots and each slot is a different spawning position in the upcoming combat phase.
+At the start of each combat phase you get to choose one out of three random [troops](https://github.com/donnerlab1/donnerdungeon-public/wiki/Troops) of the lowest level. Your main group has 5 slots and each slot is a different spawning position in the upcoming combat phase.
 
 If you have two of the same troops (same icon and bordercolor) you can combine them to become a troop of a higher level. The higher the level of a troop the stronger it gets.
 
