@@ -4,7 +4,7 @@ Donnerdungeon has a variety of troops to choose from:
 Basic melee fighter. Starts slow and weak, but has a lot of impact at higher levels. Strong against Alchemist and Archer.
 
 ## Knight
-Melee tTank. Is slow, but packs a punch and has a lot of HP. Counters Hounds.
+Melee tank. Is slow, but packs a punch and has a lot of HP. Counters Hounds.
 
 ## Hounds
 Charger. Squishy, but is strong against other light units.
