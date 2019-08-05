@@ -6,7 +6,7 @@ We will increase the weekly streams until Beta, at which point we will run 24/7 
 
 ## Sign up
 
-We currently use auth0 to manage our sign ups. As we do not require email confirmation you can take any email/password combination. However if you want to receive support we would require you to sign up with your real email.
+We currently use auth0 to manage our sign ups. As we do not require email confirmation you can use any email/password combination. However if you want to receive support we would require you to sign up with your real email.
 
 We're currently migrating to our custom solution which would not require your email, unfortunately we were not able to get it ready for this alpha stage.
 
