@@ -1,3 +1,21 @@
+## Procedure
+
 The Alpha will run in multiple stages. In the first stage we will have two streams a week, one trying to be EU friendly the other beeing US friendly.
 
 We will increase the weekly streams until Beta, at which point we will run 24/7 with special events per week (e.g. two picks per round, different round counts).
+
+## Sign up
+
+We currently use auth0 to manage our sign ups. As we do not require email confirmation you can take any email/password combination. However if you want to receive support we would require you to sign up with your real email.
+
+We're currently migrating to our custom solution which would not require your email, unfortunately we were not able to get it ready for this alpha stage.
+
+## Support and feedback
+
+For feedback, feel free to create issues in this github repository.
+
+If you require support send us an email at support@donnerlab.com with the email adress you signed up with.
+
+## Disclaimer
+
+see [here](https://github.com/donnerlab1/donnerdungeon-public/wiki)
