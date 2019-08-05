@@ -23,4 +23,4 @@ If you require support send us an email at support@donnerlab.com with the email 
 
 [play in browser](https://play.donnerlab.com) (uses unity webgl, probably doesn't work on mobile)
 
-[android apl](https://drive.google.com/file/d/1WTtbDzb1EZ7XZaTEywhXzb55z7eIf2gP/view?usp=sharing)
+[android apk](https://drive.google.com/file/d/1WTtbDzb1EZ7XZaTEywhXzb55z7eIf2gP/view?usp=sharing)
