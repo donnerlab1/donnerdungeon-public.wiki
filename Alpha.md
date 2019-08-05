@@ -24,3 +24,7 @@ If you require support send us an email at support@donnerlab.com with the email 
 [play in browser](https://play.donnerlab.com) (uses unity webgl, probably doesn't work on mobile)
 
 [android apk](https://drive.google.com/file/d/1WTtbDzb1EZ7XZaTEywhXzb55z7eIf2gP/view?usp=sharing)
+
+## Lightning Channel
+
+Our lightning node is: [034cfb8dcb453372e8f13915cc770bcd7bb0f0809dd1b47c0c3b43b969ff9ff3b7@206.189.62.95:9735](https://1ml.com/node/0380e02956c9d09d2cf349bc7f5eb4610fda0775974352fa52f7d981783e45fe03)
